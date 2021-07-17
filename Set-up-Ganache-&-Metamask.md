@@ -67,5 +67,17 @@ After clicking on `Import` Metamask should show a balance > 0 ETH as shown below
 <img src="https://github.com/the-future-of-benchmarking/dapp/blob/4554118e561097b441c09920eb34ae025762c28c/images/finished-metamask.png" align="center" width="750" >
 </p>
 
+As the last step, the account has to be connected to the webpage.
+<p style="text-align: center"><img src="https://i.ibb.co/gzfx2gj/Screenshot-2021-07-17-162148.png" alt="Screenshot-2021-07-17-162148" border="0"></p>
+As one can see in the above image, the current account is not connected.
+Please click on `not connected`.
+
+The following dialog should open:
+<p style="text-align: center"><img src="https://i.ibb.co/QdkVy5c/Screenshot-2021-07-17-165649.png" alt="Screenshot-2021-07-17-162148" border="0"></p>
+Click on connect/verbinden.
+
+---
+
+
 Congrats on completing the tutorial!
 Metamask and Ganache are now synced and after a `refresh` of the webpage it is now possible to use the client.
