@@ -1,6 +1,8 @@
 # Architecture
 The following (German) diagram explains the interactions of the main components:  
-![architecture](https://github.com/the-future-of-benchmarking/dapp/blob/4554118e561097b441c09920eb34ae025762c28c/client/src/components/Architektur.png)  
+<p align="center">
+<img src="https://github.com/the-future-of-benchmarking/dapp/blob/4554118e561097b441c09920eb34ae025762c28c/client/src/components/Architektur.png" align="center" width="600" >
+</p> 
 In the setup of Iteration 02 & 03 IndexedDB is used to cache important information locally, to avoid costly calls to the smart contract.
 React is used as a webframework, as it was more flexible for this usecase than for instance Angular.
 As Metamask is the most popular web3 extension at the moment, it was used due to its extensive documentation and integration abilities.
@@ -18,7 +20,9 @@ The `external functions`, namely `unsignedMul` and `unsignedDiv` stem from the u
 
 The calculation of ratings is performed via the smart contract in this iteration (calculating with percentages proved trickier than originally estimated).
 The following scheme shows the calculation logic:  
-![Scheme Iteration 02](https://github.com/the-future-of-benchmarking/dapp/blob/4554118e561097b441c09920eb34ae025762c28c/client/src/components/participate/scale.jpeg)
+<p align="center">
+<img src="https://github.com/the-future-of-benchmarking/dapp/blob/4554118e561097b441c09920eb34ae025762c28c/client/src/components/participate/scale.jpeg" align="center" width="500" >
+</p> 
 
 ## Iteration 03-UML 
 This UML diagram, was generated with [https://github.com/naddison36/sol2uml](https://github.com/naddison36/sol2uml) for iteration 03's contract as well:    
@@ -26,7 +30,9 @@ This UML diagram, was generated with [https://github.com/naddison36/sol2uml](htt
 
 The calculation of ratings is performed in the client at this iteration. 
 This scheme describes the used logic (luckily, as Solidity is pretty similar to JavaScript, the logic itself could be recycled):  
-![scale](https://github.com/the-future-of-benchmarking/dapp/blob/e5b23013ee525122e9ba04aea1916c2e9465b358/client/src/components/participate/scale.jpeg)
+<p align="center">
+<img src="https://github.com/the-future-of-benchmarking/dapp/blob/e5b23013ee525122e9ba04aea1916c2e9465b358/client/src/components/participate/scale.jpeg" align="center" width="500" >
+</p> 
 
 ## Important Client Libraries
 Important dependencies of the Client are:
