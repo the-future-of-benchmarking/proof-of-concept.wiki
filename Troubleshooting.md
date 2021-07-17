@@ -11,4 +11,10 @@ Please take the following steps:
 * Ensure that the account you are using is stating "connected" in Metamask (if it looks like the below image, click on `Not connected` and connect the account)
 <p style="text-align: center"><img src="https://i.ibb.co/gzfx2gj/Screenshot-2021-07-17-162148.png" alt="Screenshot-2021-07-17-162148" border="0"></p>
 
+## A contract was created, but it does not show in the "Gespeicherte Smart Contracts" Tab.
+This may be the case on public networks, where the latency until the contract is deployed is high.
+Please remain on the contract page until both a Metamask notification and a notification on the page trigger.
+
+
+
 If all of this does not help, please open an issue at this repo [https://github.com/the-future-of-benchmarking/proof-of-concept/issues/new](https://github.com/the-future-of-benchmarking/proof-of-concept/issues/new) for further assistance.
