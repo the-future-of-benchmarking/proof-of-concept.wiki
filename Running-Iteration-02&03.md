@@ -7,11 +7,12 @@ Blockchain/Ethereum:
 
 Webclient:
 - either Chrome or any Chromium related browser (i.e. Chromium Edge) [it might work on Firefox as well, although not tested]
-- Node.js > v12
+- Node.js >= v14 (the current LTS version) [https://nodejs.org/en/](https://nodejs.org/en/)
+- (optional) Yarn [https://yarnpkg.com/getting-started/install](https://yarnpkg.com/getting-started/install) (node.js ships with `npm` as its default package manager - which should be fine. One may use `yarn` for better performance. All commands are specified as `npm` and `yarn` commands)
 
 ### Procedures:
 #### Compiling the contract (in case something has changed)
-Run `npm install` and then `npx truffle compile` in the `contract` directory.
+Run `npm install` or `yarn install` and then `npx truffle compile` in the `contract` directory.
 In case you are running windows copy the contracts like this: `cp -r build/contracts ../client/src`
 For running on bash compatible OS'es (i.E. Mac or Linux-derivatives) use the `./compile-contracts.sh` script in the `contracts` folder
 
@@ -19,7 +20,7 @@ For running on bash compatible OS'es (i.E. Mac or Linux-derivatives) use the `./
 Please refer to the page at [https://github.com/the-future-of-benchmarking/proof-of-concept/wiki/Set-up-Ganache-&-Metamask](https://github.com/the-future-of-benchmarking/proof-of-concept/wiki/Set-up-Ganache-&-Metamask)
 
 ### Start Web Frontend
-Run `npm run start`
+Run `npm run start` or `yarn start`
 
 ### Start local "participation simulation" script
 
