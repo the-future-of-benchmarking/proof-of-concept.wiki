@@ -85,5 +85,5 @@ Change to the webconsole and check if the notifications are coming in on the sid
 ## Hosted versions
 Refer to [https://github.com/the-future-of-benchmarking/proof-of-concept/wiki/Hosted-Iterations](https://github.com/the-future-of-benchmarking/proof-of-concept/wiki/Hosted-Iterations)
 
-**The described local approach is the tested one. Using hosted versions is beyond the tested procedures for this app.**
+**The described local approach is the tested one. Using hosted versions is beyond the tested procedures for this app.**  
 **Use at your own risk**.
