@@ -79,3 +79,6 @@ Insert the address at [line 27](https://github.com/the-future-of-benchmarking/da
 Run the script via `npx ts-node index.ts`. 
 Change to the webconsole and check if the notifications are coming in on the side. These are events triggered, when the transactions of the script are processed on the blockchain.
 
+
+## Hosted versions
+Refer to [https://github.com/the-future-of-benchmarking/proof-of-concept/wiki/Hosted-Iterations](https://github.com/the-future-of-benchmarking/proof-of-concept/wiki/Hosted-Iterations)
