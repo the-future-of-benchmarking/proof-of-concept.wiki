@@ -1,5 +1,7 @@
 ## Using/Hosting the app (developer mode)
 
+**Although this setup is not "one-click" there is no easier possibility to both create a local blockchain and import it into a Web3 extension like MetaMask**
+
 ### Dependencies:
 Blockchain/Ethereum:
 - Ganache (Emulates an Ethereum Blockchain and provides 10 Accounts for usage) https://www.trufflesuite.com/ganache
@@ -23,7 +25,7 @@ For running on bash compatible OS'es (i.E. Mac or Linux-derivatives) use the `./
 #### Setting up Ganache/Metamask 
 Please refer to the page at [https://github.com/the-future-of-benchmarking/proof-of-concept/wiki/Set-up-Ganache-&-Metamask](https://github.com/the-future-of-benchmarking/proof-of-concept/wiki/Set-up-Ganache-&-Metamask)
 
-### Start Web Frontend
+#### Start Web Frontend
 Run `npm run start` or `yarn start`
 
 ### Start local "participation simulation" script
@@ -82,3 +84,6 @@ Change to the webconsole and check if the notifications are coming in on the sid
 
 ## Hosted versions
 Refer to [https://github.com/the-future-of-benchmarking/proof-of-concept/wiki/Hosted-Iterations](https://github.com/the-future-of-benchmarking/proof-of-concept/wiki/Hosted-Iterations)
+
+**The described local approach is the tested one. Using hosted versions is beyond the tested procedures for this app.**
+**Use at your own risk**.
