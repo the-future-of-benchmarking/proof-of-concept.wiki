@@ -2,6 +2,8 @@
 
 **Although this setup is not "one-click" there is no easier possibility to both create a local blockchain and import it into a Web3 extension like MetaMask**
 
+Please refer to [Troubleshooting](https://github.com/the-future-of-benchmarking/proof-of-concept/wiki/Troubleshooting) in case errors occur.
+
 ### Dependencies:
 Blockchain/Ethereum:
 - Ganache (Emulates an Ethereum Blockchain and provides 10 Accounts for usage) https://www.trufflesuite.com/ganache
@@ -27,6 +29,7 @@ Please refer to the page at [https://github.com/the-future-of-benchmarking/proof
 
 #### Start Web Frontend
 Run `npm run start` or `yarn start`
+=> The webapp now runs under [http://localhost:3000/](http://localhost:3000/) 
 
 ### Start local "participation simulation" script
 
@@ -79,7 +82,7 @@ Create a contract via the web interface and copy its address.
 Insert the address at [line 27](https://github.com/the-future-of-benchmarking/dapp/blob/homomorphic-encryption/contract/index.ts#L27) and [line 42](https://github.com/the-future-of-benchmarking/dapp/blob/homomorphic-encryption/contract/index.ts#L42) `const instance = new BenchmarkClient(web3, "[HERE]", account)`
 
 Run the script via `npx ts-node index.ts`. 
-Change to the webconsole and check if the notifications are coming in on the side. These are events triggered, when the transactions of the script are processed on the blockchain.
+Change to the webapp and check if the notifications are coming in on the side. These are events triggered, when the transactions of the script are processed on the blockchain.
 
 
 ## Hosted versions
