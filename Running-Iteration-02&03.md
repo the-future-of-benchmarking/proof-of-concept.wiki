@@ -6,9 +6,13 @@ Blockchain/Ethereum:
 - Metamask Browser extension (provides underlying primitives for connecting to Ethereum/Ganache either via Infura or locally) https://chrome.google.com/webstore/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=de
 
 Webclient:
-- either Chrome or any Chromium related browser (i.e. Chromium Edge) [it might work on Firefox as well, although not tested]
+- either Chrome or any Chromium related browser (i.e. Chromium Edge) [it might work on Firefox as well, although not tested] [https://www.google.de/chrome](https://www.google.de/chrome) or [https://www.microsoft.com/de-de/edge](https://www.microsoft.com/de-de/edge)
 - Node.js >= v14 (the current LTS version) [https://nodejs.org/en/](https://nodejs.org/en/)
 - (optional) Yarn [https://yarnpkg.com/getting-started/install](https://yarnpkg.com/getting-started/install) (node.js ships with `npm` as its default package manager - which should be fine. One may use `yarn` for better performance. All commands are specified as `npm` and `yarn` commands)
+
+### Development environment
+The developer used Windows Subsystem for Linux v2 as the development environment, combined with Visual Studio Code [https://code.visualstudio.com/](https://code.visualstudio.com/). 
+The used distribution was `Ubuntu 20.04`.
 
 ### Procedures:
 #### Compiling the contract (in case something has changed)
