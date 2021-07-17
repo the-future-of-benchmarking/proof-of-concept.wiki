@@ -1,4 +1,3 @@
-# Hosted Iterations
 With the help of Github's Pages feature, the respective iterations could be hosted on a github owned domain.
 The corresponding repositories with the build output are located here:
 * Iteration 2 - [https://github.com/the-future-of-benchmarking/hosted-iteration-02](https://github.com/the-future-of-benchmarking/hosted-iteration-02)
