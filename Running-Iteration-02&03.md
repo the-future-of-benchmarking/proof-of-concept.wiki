@@ -98,9 +98,3 @@ Insert the address at [line 27](https://github.com/the-future-of-benchmarking/da
 Run the script via `npx ts-node index.ts`. 
 Change to the webconsole and check if the notifications are coming in on the side. These are events triggered, when the transactions of the script are processed on the blockchain.
 
-## Hosted app
-Iteration 2 is hosted at [https://the-future-of-benchmarking.github.io/hosted-iteration-02/](https://the-future-of-benchmarking.github.io/hosted-iteration-02/). 
-Iteration 3 is hosted at [https://the-future-of-benchmarking.github.io/hosted-iteration-03/](https://the-future-of-benchmarking.github.io/hosted-iteration-03/). 
-Using a local blockchain hosted via Ganache is not possible, as Ganache runs on http and not https. 
-Thus this version is not tested by the developer. 
-Please use at your own risk.
